@@ -1,0 +1,29 @@
+[gd_resource type="ShaderMaterial" load_steps=2 format=2]
+
+[sub_resource type="Shader" id=10]
+code = "shader_type canvas_item;
+uniform vec4 color: hint_color;
+uniform vec2 thicknes;
+
+void fragment(){
+	COLOR = texture(TEXTURE,UV);
+	
+	if (UV.x <thicknes.x) {
+		COLOR = color
+	}
+	if (UV.x > 1.0-thicknes.x){
+		COLOR = color
+	}
+	if (UV.y > 1.0-thicknes.y){
+		COLOR = color
+	}
+	if (UV.y < thicknes.y){
+		COLOR = color
+	}
+	
+}"
+
+[resource]
+shader = SubResource( 10 )
+shader_param/color = Color( 0, 0, 0, 1 )
+shader_param/thicknes = Vector2( 0.003, 0.2 )

@@ -1,0 +1,15 @@
+[remap]
+
+importer="ogg_vorbis"
+type="AudioStreamOGGVorbis"
+path="res://.import/Bounce2 (1).ogg-10f6ba882409597f3b46d0996615f25e.oggstr"
+
+[deps]
+
+source_file="res://Sounds/Bounce2 (1).ogg"
+dest_files=[ "res://.import/Bounce2 (1).ogg-10f6ba882409597f3b46d0996615f25e.oggstr" ]
+
+[params]
+
+loop=false
+loop_offset=0

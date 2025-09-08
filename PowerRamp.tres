@@ -1,0 +1,5 @@
+[gd_resource type="Gradient" format=2]
+
+[resource]
+offsets = PoolRealArray( 0, 0.360248, 0.695652, 1 )
+colors = PoolColorArray( 0.282917, 1, 0.0117188, 1, 0.888184, 0.887465, 0.152657, 1, 0.89209, 0.562388, 0.153328, 1, 1, 0, 0, 1 )

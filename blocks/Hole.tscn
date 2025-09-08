@@ -1,0 +1,60 @@
+[gd_scene load_steps=6 format=2]
+
+[ext_resource path="res://blocks/Hole.gd" type="Script" id=1]
+[ext_resource path="res://graphics/Redflag.png" type="Texture" id=2]
+[ext_resource path="res://graphics/FlagHole.png" type="Texture" id=3]
+
+[sub_resource type="CircleShape2D" id=1]
+radius = 14.0
+
+[sub_resource type="CircleShape2D" id=2]
+radius = 7.07107
+
+[node name="Hole" type="Node2D"]
+z_index = 1
+script = ExtResource( 1 )
+
+[node name="Hole" type="Node2D" parent="."]
+z_index = -1
+
+[node name="Flag" type="TextureRect" parent="Hole"]
+margin_left = -15.0
+margin_top = -30.0
+margin_right = 25.0
+margin_bottom = 10.0
+rect_scale = Vector2( 1.5, 1.5 )
+texture = ExtResource( 3 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="Flag" type="Node2D" parent="."]
+z_index = 4096
+
+[node name="TextureRect" type="TextureRect" parent="Flag"]
+margin_left = -15.0
+margin_top = -30.0
+margin_right = 25.0
+margin_bottom = 10.0
+rect_scale = Vector2( 1.5, 1.5 )
+texture = ExtResource( 2 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="Outer" type="Area2D" parent="."]
+collision_mask = 7
+space_override = 1
+gravity_point = true
+gravity = 4096.0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Outer"]
+shape = SubResource( 1 )
+
+[node name="Inner" type="Area2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Inner"]
+shape = SubResource( 2 )
+
+[connection signal="area_entered" from="Outer" to="." method="_on_Outer_area_entered"]
+[connection signal="body_entered" from="Outer" to="." method="_on_Outer_body_entered"]

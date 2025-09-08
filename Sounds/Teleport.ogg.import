@@ -1,0 +1,15 @@
+[remap]
+
+importer="ogg_vorbis"
+type="AudioStreamOGGVorbis"
+path="res://.import/Teleport.ogg-50f190c22c519e5d9e41dee64f3d6cfd.oggstr"
+
+[deps]
+
+source_file="res://Sounds/Teleport.ogg"
+dest_files=[ "res://.import/Teleport.ogg-50f190c22c519e5d9e41dee64f3d6cfd.oggstr" ]
+
+[params]
+
+loop=false
+loop_offset=0

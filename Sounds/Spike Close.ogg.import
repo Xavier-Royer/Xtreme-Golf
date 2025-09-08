@@ -1,0 +1,15 @@
+[remap]
+
+importer="ogg_vorbis"
+type="AudioStreamOGGVorbis"
+path="res://.import/Spike Close.ogg-ace0e7b7fe9aadb21e7b2d35e780daac.oggstr"
+
+[deps]
+
+source_file="res://Sounds/Spike Close.ogg"
+dest_files=[ "res://.import/Spike Close.ogg-ace0e7b7fe9aadb21e7b2d35e780daac.oggstr" ]
+
+[params]
+
+loop=false
+loop_offset=0

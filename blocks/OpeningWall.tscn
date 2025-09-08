@@ -1,0 +1,45 @@
+[gd_scene load_steps=6 format=2]
+
+[ext_resource path="res://graphics/wall.png" type="Texture" id=1]
+[ext_resource path="res://OpeningWall.gd" type="Script" id=2]
+[ext_resource path="res://graphics/HugeGrass.png" type="Texture" id=3]
+
+[sub_resource type="PhysicsMaterial" id=2]
+
+[sub_resource type="RectangleShape2D" id=1]
+extents = Vector2( 15, 15 )
+
+[node name="OpeningWall" type="StaticBody2D"]
+position = Vector2( 30, 30 )
+physics_material_override = SubResource( 2 )
+script = ExtResource( 2 )
+
+[node name="Grass" type="TextureRect" parent="."]
+margin_left = -15.0
+margin_top = -15.0
+margin_right = 5.0
+margin_bottom = 5.0
+rect_scale = Vector2( 1.5, 1.5 )
+texture = ExtResource( 3 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="Wall" type="TextureRect" parent="."]
+margin_left = -10.0
+margin_top = -10.0
+margin_right = 10.0
+margin_bottom = 10.0
+grow_horizontal = 2
+grow_vertical = 2
+rect_min_size = Vector2( 20, 20 )
+size_flags_horizontal = 2
+size_flags_vertical = 2
+texture = ExtResource( 1 )
+expand = true
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource( 1 )

@@ -1,0 +1,15 @@
+[remap]
+
+importer="ogg_vorbis"
+type="AudioStreamOGGVorbis"
+path="res://.import/CreteExplode.ogg-fc23db2ab2cc1d30faf23e275732358c.oggstr"
+
+[deps]
+
+source_file="res://Sounds/CreteExplode.ogg"
+dest_files=[ "res://.import/CreteExplode.ogg-fc23db2ab2cc1d30faf23e275732358c.oggstr" ]
+
+[params]
+
+loop=false
+loop_offset=0

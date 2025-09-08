@@ -1,0 +1,15 @@
+[remap]
+
+importer="ogg_vorbis"
+type="AudioStreamOGGVorbis"
+path="res://.import/BallHit.ogg-ca9f20f9ec2781cf004b3d8b12479260.oggstr"
+
+[deps]
+
+source_file="res://Sounds/BallHit.ogg"
+dest_files=[ "res://.import/BallHit.ogg-ca9f20f9ec2781cf004b3d8b12479260.oggstr" ]
+
+[params]
+
+loop=true
+loop_offset=0
